@@ -172,495 +172,362 @@
     </div>
   </div>
 
-  <!-- HEADER -->
-  <header class="main-header header-glass" id="mainHeader" style="background-color: white;">
-    
-<nav class="navbar navbar-expand-lg py-0" aria-label="Main navigation">
-    <div class="container">
 
-        <!-- BRAND LOGO -->
-        <a class="brand-logo" href="index.html" aria-label="School Homepage">
-            <img src="assets/img/mainlogo.png" alt="School Logo" class="brand-logo-img">
-        </a>
+    <!-- HEADER -->
+    <header class="main-header header-glass" id="mainHeader" style="background-color: white;">
 
-        <!-- MOBILE TOGGLER -->
-        <button class="navbar-toggler d-lg-none ms-auto me-2"
-                type="button"
-                data-bs-toggle="offcanvas"
-                data-bs-target="#offcanvasMobileHeader"
-                aria-controls="offcanvasMobileHeader"
-                aria-label="Toggle navigation">
-            <i class="fa-solid fa-bars-staggered"></i>
-        </button>
+        <nav class="navbar navbar-expand-lg py-0" aria-label="Main navigation">
+            <div class="container">
 
-        <!-- DESKTOP NAVIGATION -->
-        <div class="collapse navbar-collapse justify-content-center" id="mainNavbar">
+                <!-- BRAND LOGO -->
+                <a class="brand-logo" href="index.html" aria-label="School Homepage">
+                    <img src="assets/img/mainlogo.png" alt="School Logo" class="brand-logo-img">
+                </a>
 
-            <ul class="navbar-nav align-items-lg-center">
+                <!-- MOBILE TOGGLER -->
+                <button class="navbar-toggler d-lg-none ms-auto me-2" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasMobileHeader" aria-controls="offcanvasMobileHeader"
+                    aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
 
-                <!-- HOME -->
-                <li class="nav-item">
-                    <a class="nav-link active" href="index.html" aria-current="page">
-                        Home
+                <!-- DESKTOP NAVIGATION -->
+                <div class="collapse navbar-collapse justify-content-center" id="mainNavbar">
+
+                    <ul class="navbar-nav align-items-lg-center">
+
+                        <!-- HOME -->
+                        <li class="nav-item">
+                            <a class="nav-link " href="index.html" aria-current="page">
+                                Home
+                            </a>
+                        </li>
+
+                        <!-- ABOUT -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link active dropdown-toggle" href="#" id="aboutDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                About
+                                <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
+                            </a>
+
+                            <div class="dropdown-menu dropdown-home" aria-labelledby="aboutDropdown">
+                                <a href="school-profile.html" class="dropdown-item">
+                                    <span>School Profile</span>
+                                </a>
+                                <a href="history.html" class="dropdown-item" style="background-color: aliceblue;">
+                                    <span>Our History</span>
+                                </a>
+                                <a href="vision-mission.html" class="dropdown-item">
+                                    <span>Vision &amp; Mission</span>
+                                </a>
+                                <a href="core-values.html" class="dropdown-item">
+                                    <span>Core Values</span>
+                                </a>
+                                <a href="school-motto.html" class="dropdown-item">
+                                    <span>School Motto</span>
+                                </a>
+                            </div>
+                        </li>
+
+                        <!-- ACADEMICS -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="academicsDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Academics
+                                <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
+                            </a>
+
+                            <div class="dropdown-menu dropdown-home" aria-labelledby="academicsDropdown">
+                                <a href="kindergarten.html" class="dropdown-item">
+                                    <span>Kindergarten (KG)</span>
+                                </a>
+                                <a href="primary.html" class="dropdown-item">
+                                    <span>Primary School (I–V)</span>
+                                </a>
+                                <a href="middle-school.html" class="dropdown-item">
+                                    <span>Middle School (VI–VIII)</span>
+                                </a>
+                                <a href="secondary-school.html" class="dropdown-item">
+                                    <span>Secondary School (IX–X)</span>
+                                </a>
+                                <a href="higher-secondary.html" class="dropdown-item">
+                                    <span>Higher Secondary (XI–XII)</span>
+                                </a>
+                            </div>
+                        </li>
+
+                        <!-- STUDENTS LIFE -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="studentsLifeDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Student Life
+                                <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
+                            </a>
+
+                            <div class="dropdown-menu dropdown-home" aria-labelledby="studentsLifeDropdown">
+                                <a href="academic-excellence.html" class="dropdown-item">
+                                    <span>Academic Excellence</span>
+                                </a>
+                                <a href="communication-excellence.html" class="dropdown-item">
+                                    <span>Communication Excellence</span>
+                                </a>
+                                <a href="sports-excellence.html" class="dropdown-item">
+                                    <span>Sports Excellence</span>
+                                </a>
+                                <a href="cultural-excellence.html" class="dropdown-item">
+                                    <span>Cultural Excellence</span>
+                                </a>
+                            </div>
+                        </li>
+
+                        <!-- MANAGEMENT -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="managementDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Management
+                                <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
+                            </a>
+
+                            <div class="dropdown-menu dropdown-home" aria-labelledby="managementDropdown">
+                                <a href="correspondent-message.html" class="dropdown-item">
+                                    <span>Correspondent's Message</span>
+                                </a>
+                                <a href="principal-message.html" class="dropdown-item">
+                                    <span>Principal's Message</span>
+                                </a>
+                            </div>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="rules.html" aria-current="page">
+                                Rules & Regulations
+                            </a>
+                        </li>
+                        <!-- ADMISSIONS -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="admissionsDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Contact
+                                <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
+                            </a>
+
+                            <div class="dropdown-menu dropdown-home" aria-labelledby="admissionsDropdown">
+                                <a href="contact.html" class="dropdown-item">
+                                    <span>Contact Us</span>
+                                </a>
+                                <a href="career.html" class="dropdown-item">
+                                    <span>Career</span>
+                                </a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- DESKTOP CONTACT BUTTON -->
+                <div class="header-actions d-none d-lg-flex">
+                    <a href="admission.html" class="btn btn-primary">
+                        <span>Admission</span>
                     </a>
-                </li>
+                </div>
 
-                <!-- ABOUT -->
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle"
-                       href="#"
-                       id="aboutDropdown"
-                       role="button"
-                       data-bs-toggle="dropdown"
-                       aria-expanded="false">
-                        About
-                        <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
-                    </a>
+            </div>
+        </nav>
 
-                    <div class="dropdown-menu dropdown-home" aria-labelledby="aboutDropdown">
-                        <a href="school-profile.html" class="dropdown-item">
-                            <span>School Profile</span>
-                        </a>
-                        <a href="history.html" class="dropdown-item">
-                            <span>Our History</span>
-                        </a>
-                        <a href="vision-mission.html" class="dropdown-item">
-                            <span>Vision &amp; Mission</span>
-                        </a>
-                        <a href="core-values.html" class="dropdown-item">
-                            <span>Core Values</span>
-                        </a>
-                        <a href="school-motto.html" class="dropdown-item">
-                            <span>School Motto</span>
-                        </a>
-                    </div>
-                </li>
+    </header>
 
-                <!-- ACADEMICS -->
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle"
-                       href="#"
-                       id="academicsDropdown"
-                       role="button"
-                       data-bs-toggle="dropdown"
-                       aria-expanded="false">
-                        Academics
-                        <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
-                    </a>
-
-                    <div class="dropdown-menu dropdown-home" aria-labelledby="academicsDropdown">
-                        <a href="kindergarten.html" class="dropdown-item">
-                            <span>Kindergarten (KG)</span>
-                        </a>
-                        <a href="primary.html" class="dropdown-item">
-                            <span>Primary School (I–V)</span>
-                        </a>
-                        <a href="middle-school.html" class="dropdown-item">
-                            <span>Middle School (VI–VIII)</span>
-                        </a>
-                        <a href="secondary-school.html" class="dropdown-item">
-                            <span>Secondary School (IX–X)</span>
-                        </a>
-                        <a href="higher-secondary.html" class="dropdown-item">
-                            <span>Higher Secondary (XI–XII)</span>
-                        </a>
-                    </div>
-                </li>
-
-                <!-- STUDENTS LIFE -->
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle"
-                       href="#"
-                       id="studentsLifeDropdown"
-                       role="button"
-                       data-bs-toggle="dropdown"
-                       aria-expanded="false">
-                        Student Life
-                        <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
-                    </a>
-
-                    <div class="dropdown-menu dropdown-home" aria-labelledby="studentsLifeDropdown">
-                        <a href="academic-excellence.html" class="dropdown-item">
-                            <span>Academic Excellence</span>
-                        </a>
-                        <a href="communication-excellence.html" class="dropdown-item">
-                            <span>Communication Excellence</span>
-                        </a>
-                        <a href="sports-excellence.html" class="dropdown-item">
-                            <span>Sports Excellence</span>
-                        </a>
-                        <a href="cultural-excellence.html" class="dropdown-item">
-                            <span>Cultural Excellence</span>
-                        </a>
-                    </div>
-                </li>
-
-                <!-- MANAGEMENT -->
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle"
-                       href="#"
-                       id="managementDropdown"
-                       role="button"
-                       data-bs-toggle="dropdown"
-                       aria-expanded="false">
-                        Management
-                        <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
-                    </a>
-
-                    <div class="dropdown-menu dropdown-home" aria-labelledby="managementDropdown">
-                        <a href="chairman-message.html" class="dropdown-item">
-                            <span>Chairman's Message</span>
-                        </a>
-                        <a href="correspondent-message.html" class="dropdown-item">
-                            <span>Correspondent's Message</span>
-                        </a>
-                        <a href="principal-message.html" class="dropdown-item">
-                            <span>Principal's Message</span>
-                        </a>
-                    </div>
-                </li>
-
-                <!-- PARENTS CORNER -->
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle"
-                       href="#"
-                       id="parentsDropdown"
-                       role="button"
-                       data-bs-toggle="dropdown"
-                       aria-expanded="false">
-                        Parent's Corner
-                        <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
-                    </a>
-
-                    <div class="dropdown-menu dropdown-home" aria-labelledby="parentsDropdown">
-                        <a href="school-timings.html" class="dropdown-item">
-                            <span>School Timings</span>
-                        </a>
-                        <a href="uniform.html" class="dropdown-item">
-                            <span>Uniform</span>
-                        </a>
-                        <a href="school-rules.html" class="dropdown-item">
-                            <span>School Rules</span>
-                        </a>
-                        <a href="fee-guidelines.html" class="dropdown-item">
-                            <span>Fee Guidelines</span>
-                        </a>
-                        <a href="examination-information.html" class="dropdown-item">
-                            <span>Examination Information</span>
-                        </a>
-                    </div>
-                </li>
-
-                <!-- ADMISSIONS -->
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle"
-                       href="#"
-                       id="admissionsDropdown"
-                       role="button"
-                       data-bs-toggle="dropdown"
-                       aria-expanded="false">
-                        Admissions
-                        <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
-                    </a>
-
-                    <div class="dropdown-menu dropdown-home" aria-labelledby="admissionsDropdown">
-                        <a href="admissions.html" class="dropdown-item">
-                            <span>Admission Overview</span>
-                        </a>
-                        <a href="admission-procedure.html" class="dropdown-item">
-                            <span>Admission Procedure</span>
-                        </a>
-                        <a href="eligibility.html" class="dropdown-item">
-                            <span>Eligibility</span>
-                        </a>
-                        <a href="documents-required.html" class="dropdown-item">
-                            <span>Required Documents</span>
-                        </a>
-                        <a href="admission-enquiry.html" class="dropdown-item">
-                            <span>Admission Enquiry</span>
-                        </a>
-                    </div>
-                </li>
-            </ul>
-        </div>
-
-        <!-- DESKTOP CONTACT BUTTON -->
-        <div class="header-actions d-none d-lg-flex">
-            <a href="contact-us.html" class="btn btn-primary">
-                <span>Contact</span>
+    <!-- MOBILE NAVIGATION MENU -->
+    <div class="offcanvas offcanvas-end offcanvas-mobile" tabindex="-1" id="offcanvasMobileHeader"
+        aria-labelledby="offcanvasMobileHeaderLabel">
+        <div class="offcanvas-header">
+            <a class="brand-logo" href="index.html" id="offcanvasMobileHeaderLabel">
+                <img src="assets/img/mainlogo.png" alt="Travexa" class="brand-logo-img">
             </a>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
         </div>
+        <div class="offcanvas-body d-flex flex-column justify-content-between">
+            <div>
 
+
+                <!-- MOBILE NAVIGATION MENU LINKS -->
+                <ul class="navbar-nav">
+
+                    <!-- HOME -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html" aria-current="page">
+                            Home
+                        </a>
+                    </li>
+
+                    <!-- ABOUT -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link active dropdown-toggle" href="#" id="mobileAboutDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            About
+                            <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
+                        </a>
+
+                        <div class="dropdown-menu dropdown-home" aria-labelledby="mobileAboutDropdown">
+
+                            <a href="school-profile.html" class="dropdown-item">
+                                <span>School Profile</span>
+                            </a>
+
+                            <a href="history.html" class="dropdown-item" style="background-color: aliceblue;">
+                                <span>Our History</span>
+                            </a>
+
+                            <a href="vision-mission.html" class="dropdown-item">
+                                <span>Vision &amp; Mission</span>
+                            </a>
+
+                            <a href="core-values.html" class="dropdown-item">
+                                <span>Core Values</span>
+                            </a>
+
+                            <a href="school-motto.html" class="dropdown-item">
+                                <span>School Motto</span>
+                            </a>
+
+                        </div>
+                    </li>
+
+                    <!-- ACADEMICS -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="mobileAcademicsDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Academics
+                            <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
+                        </a>
+
+                        <div class="dropdown-menu dropdown-home" aria-labelledby="mobileAcademicsDropdown">
+
+                            <a href="kindergarten.html" class="dropdown-item">
+                                <span>Kindergarten (KG)</span>
+                            </a>
+
+                            <a href="primary.html" class="dropdown-item">
+                                <span>Primary School (I–V)</span>
+                            </a>
+
+                            <a href="middle-school.html" class="dropdown-item">
+                                <span>Middle School (VI–VIII)</span>
+                            </a>
+
+                            <a href="secondary-school.html" class="dropdown-item">
+                                <span>Secondary School (IX–X)</span>
+                            </a>
+
+                            <a href="higher-secondary.html" class="dropdown-item">
+                                <span>Higher Secondary (XI–XII)</span>
+                            </a>
+
+                        </div>
+                    </li>
+
+                    <!-- STUDENT LIFE -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="mobileStudentsLifeDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Student Life
+                            <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
+                        </a>
+
+                        <div class="dropdown-menu dropdown-home" aria-labelledby="mobileStudentsLifeDropdown">
+
+                            <a href="primary.html" class="dropdown-item">
+                                <span>Academic Excellence</span>
+                            </a>
+
+                            <a href="middle-school.html" class="dropdown-item">
+                                <span>Communication Excellence</span>
+                            </a>
+
+                            <a href="senior-secondary.html" class="dropdown-item">
+                                <span>Sports Excellence</span>
+                            </a>
+
+                            <a href="faculty.html" class="dropdown-item">
+                                <span>Cultural Excellence</span>
+                            </a>
+
+                        </div>
+                    </li>
+
+                    <!-- MANAGEMENT -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="mobileManagementDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Management
+                            <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
+                        </a>
+
+                        <div class="dropdown-menu dropdown-home" aria-labelledby="mobileManagementDropdown">
+
+                            <a href="clubs-activities.html" class="dropdown-item">
+                                <span>Correspondent's Message</span>
+                            </a>
+
+                            <a href="arts-crafts.html" class="dropdown-item">
+                                <span>Principal's Message</span>
+                            </a>
+
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="rules.html" aria-current="page">
+                          Rules & Regulation
+                        </a>
+                    </li>
+
+                    <!-- ADMISSIONS -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="mobileAdmissionsDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                           Contact
+                            <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
+                        </a>
+
+                        <div class="dropdown-menu dropdown-home" aria-labelledby="mobileAdmissionsDropdown">
+
+                            <a href="contact.html" class="dropdown-item">
+                                <span>Contact Us</span>
+                            </a>
+
+                            <a href="career.html" class="dropdown-item">
+                                <span>Career</span>
+                            </a>
+
+                        </div>
+                    </li>
+
+                    <!-- CONTACT -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="admission.html">
+                           Admission
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+            <!-- Footer & Contact -->
+            <div>
+                <a href="contact.html" class="btn btn-primary w-100 justify-content-center mb-3">
+                    <span>Contact us</span>
+                    <i class="fa-solid fa-paper-plane fs-7"></i>
+                </a>
+                <div class="offcanvas-contact-box text-center">
+                    <div class="fw-bold mb-1 fs-7">
+                        139/1 RENGA NAGAR,ATTUR MAIN ROAD,PERAMBALUR,621212</div>
+                    <a href="tel:9994036194" class="text-primary fw-bold fs-7 d-block">
+                        9994036194</a>
+                    <a href="mailto:maragathaam26@gmail.com" class="text-muted fs-8">maragathaam26@gmail.com</a>
+                </div>
+            </div>
+        </div>
     </div>
-</nav>
-
-  </header>
-
-  <!-- MOBILE NAVIGATION MENU -->
-  <div class="offcanvas offcanvas-end offcanvas-mobile" tabindex="-1" id="offcanvasMobileHeader"
-    aria-labelledby="offcanvasMobileHeaderLabel">
-    <div class="offcanvas-header">
-      <a class="brand-logo" href="index.html" id="offcanvasMobileHeaderLabel">
-        <img src="assets/img/mainlogo.png" alt="Travexa" class="brand-logo-img">
-      </a>
-      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-    </div>
-    <div class="offcanvas-body d-flex flex-column justify-content-between">
-      <div>
-
-
-<!-- MOBILE NAVIGATION MENU LINKS -->
-<ul class="navbar-nav">
-
-    <!-- HOME -->
-    <li class="nav-item">
-        <a class="nav-link active" href="index.html" aria-current="page">
-            Home
-        </a>
-    </li>
-
-    <!-- ABOUT -->
-    <li class="nav-item dropdown">
-        <a class="nav-link dropdown-toggle"
-           href="#"
-           id="mobileAboutDropdown"
-           role="button"
-           data-bs-toggle="dropdown"
-           aria-expanded="false">
-            About
-            <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
-        </a>
-
-        <div class="dropdown-menu dropdown-home"
-             aria-labelledby="mobileAboutDropdown">
-
-            <a href="school-profile.html" class="dropdown-item">
-                <span>School Profile</span>
-            </a>
-
-            <a href="history.html" class="dropdown-item">
-                <span>Our History</span>
-            </a>
-
-            <a href="vision-mission.html" class="dropdown-item">
-                <span>Vision &amp; Mission</span>
-            </a>
-
-            <a href="core-values.html" class="dropdown-item">
-                <span>Core Values</span>
-            </a>
-
-            <a href="school-motto.html" class="dropdown-item">
-                <span>School Motto</span>
-            </a>
-
-        </div>
-    </li>
-
-    <!-- ACADEMICS -->
-    <li class="nav-item dropdown">
-        <a class="nav-link dropdown-toggle"
-           href="#"
-           id="mobileAcademicsDropdown"
-           role="button"
-           data-bs-toggle="dropdown"
-           aria-expanded="false">
-            Academics
-            <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
-        </a>
-
-        <div class="dropdown-menu dropdown-home"
-             aria-labelledby="mobileAcademicsDropdown">
-
-            <a href="kindergarten.html" class="dropdown-item">
-                <span>Kindergarten (KG)</span>
-            </a>
-
-            <a href="primary.html" class="dropdown-item">
-                <span>Primary School (I–V)</span>
-            </a>
-
-            <a href="middle-school.html" class="dropdown-item">
-                <span>Middle School (VI–VIII)</span>
-            </a>
-
-            <a href="secondary-school.html" class="dropdown-item">
-                <span>Secondary School (IX–X)</span>
-            </a>
-
-            <a href="higher-secondary.html" class="dropdown-item">
-                <span>Higher Secondary (XI–XII)</span>
-            </a>
-
-        </div>
-    </li>
-
-    <!-- STUDENT LIFE -->
-    <li class="nav-item dropdown">
-        <a class="nav-link dropdown-toggle"
-           href="#"
-           id="mobileStudentsLifeDropdown"
-           role="button"
-           data-bs-toggle="dropdown"
-           aria-expanded="false">
-            Student Life
-            <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
-        </a>
-
-        <div class="dropdown-menu dropdown-home"
-             aria-labelledby="mobileStudentsLifeDropdown">
-
-            <a href="primary.html" class="dropdown-item">
-                <span>Academic Excellence</span>
-            </a>
-
-            <a href="middle-school.html" class="dropdown-item">
-                <span>Communication Excellence</span>
-            </a>
-
-            <a href="senior-secondary.html" class="dropdown-item">
-                <span>Sports Excellence</span>
-            </a>
-
-            <a href="faculty.html" class="dropdown-item">
-                <span>Cultural Excellence</span>
-            </a>
-
-        </div>
-    </li>
-
-    <!-- MANAGEMENT -->
-    <li class="nav-item dropdown">
-        <a class="nav-link dropdown-toggle"
-           href="#"
-           id="mobileManagementDropdown"
-           role="button"
-           data-bs-toggle="dropdown"
-           aria-expanded="false">
-            Management
-            <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
-        </a>
-
-        <div class="dropdown-menu dropdown-home"
-             aria-labelledby="mobileManagementDropdown">
-
-            <a href="student-council.html" class="dropdown-item">
-                <span>Chairman's Message</span>
-            </a>
-
-            <a href="clubs-activities.html" class="dropdown-item">
-                <span>Correspondent's Message</span>
-            </a>
-
-            <a href="arts-crafts.html" class="dropdown-item">
-                <span>Principal's Message</span>
-            </a>
-
-        </div>
-    </li>
-
-    <!-- PARENT'S CORNER -->
-    <li class="nav-item dropdown">
-        <a class="nav-link dropdown-toggle"
-           href="#"
-           id="mobileParentsDropdown"
-           role="button"
-           data-bs-toggle="dropdown"
-           aria-expanded="false">
-            Parent's Corner
-            <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
-        </a>
-
-        <div class="dropdown-menu dropdown-home"
-             aria-labelledby="mobileParentsDropdown">
-
-            <a href="school-timings.html" class="dropdown-item">
-                <span>School Timings</span>
-            </a>
-
-            <a href="uniform.html" class="dropdown-item">
-                <span>Uniform</span>
-            </a>
-
-            <a href="school-rules.html" class="dropdown-item">
-                <span>School Rules</span>
-            </a>
-
-            <a href="fee-guidelines.html" class="dropdown-item">
-                <span>Fee Guidelines</span>
-            </a>
-
-            <a href="examination-information.html" class="dropdown-item">
-                <span>Examination Information</span>
-            </a>
-
-        </div>
-    </li>
-
-    <!-- ADMISSIONS -->
-    <li class="nav-item dropdown">
-        <a class="nav-link dropdown-toggle"
-           href="#"
-           id="mobileAdmissionsDropdown"
-           role="button"
-           data-bs-toggle="dropdown"
-           aria-expanded="false">
-            Admissions
-            <i class="fa-solid fa-chevron-down ms-1 fs-8"></i>
-        </a>
-
-        <div class="dropdown-menu dropdown-home"
-             aria-labelledby="mobileAdmissionsDropdown">
-
-            <a href="admissions.html" class="dropdown-item">
-                <span>Admission Overview</span>
-            </a>
-
-            <a href="admission-procedure.html" class="dropdown-item">
-                <span>Admission Procedure</span>
-            </a>
-
-            <a href="eligibility.html" class="dropdown-item">
-                <span>Eligibility</span>
-            </a>
-
-            <a href="documents-required.html" class="dropdown-item">
-                <span>Required Documents</span>
-            </a>
-
-            <a href="admission-enquiry.html" class="dropdown-item">
-                <span>Admission Enquiry</span>
-            </a>
-
-        </div>
-    </li>
-
-    <!-- CONTACT -->
-    <li class="nav-item">
-        <a class="nav-link" href="contact-us.html">
-            Contact
-        </a>
-    </li>
-
-</ul>
-
-      </div>
-      <!-- Footer & Contact -->
-      <div>
-        <a href="contact-us.html" class="btn btn-primary w-100 justify-content-center mb-3">
-          <span>Contact us</span>
-          <i class="fa-solid fa-paper-plane fs-7"></i>
-        </a>
-        <div class="offcanvas-contact-box text-center">
-          <div class="fw-bold mb-1 fs-7">
-139/1 RENGA NAGAR,ATTUR MAIN ROAD,PERAMBALUR,621212</div>
-          <a href="tel:9994036194" class="text-primary fw-bold fs-7 d-block">
-9994036194</a>
-          <a href="mailto:maragathaam26@gmail.com" class="text-muted fs-8">maragathaam26@gmail.com</a>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <!-- FULLSCREEN LUXURY SEARCH MODAL -->
   <div class="modal fade search-modal" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel"
@@ -1014,213 +881,201 @@
 </section>
 
 
+   <!--MARAGATHAAM RESPONSIVE FOOTER -->
+    <footer class="bb-footer" id="bb-footer">
+        <div class="bb-footer-container">
 
+            <div class="bb-footer-grid">
 
-<!--MARAGATHAAM RESPONSIVE FOOTER -->
-<footer class="bb-footer" id="bb-footer">
-    <div class="bb-footer-container">
+                <!-- SCHOOL INFORMATION -->
+                <div class="bb-footer-column bb-footer-about" style="text-align: center;">
 
-        <div class="bb-footer-grid">
+                    <a href="index.html" class="bb-footer-logo" style="background-color: white;border-radius: 5px;">
+                        <img src="assets/img/mainlogo.png" alt="Maragathaam Matriculation Higher Secondary School Logo">
+                    </a>
 
-            <!-- SCHOOL INFORMATION -->
-            <div class="bb-footer-column bb-footer-about">
+                    <h3 class="bb-footer-heading">
+                        Maragathaam Matriculation Higher Secondary School
+                    </h3>
 
-                <a href="index.html" class="bb-footer-logo"
-                   style="background-color: white;border-radius: 5px;">
-                    <img src="assets/img/mainlogo.png"
-                         alt="Maragathaam Matriculation Higher Secondary School Logo">
-                </a>
+                    <p class="bb-footer-description">
+                        We are committed to providing quality education that
+                        nurtures knowledge, character and creativity, empowering
+                        students to achieve their potential and become responsible
+                        individuals.
+                    </p>
 
-                <h3 class="bb-footer-heading">
-                    Maragathaam Matriculation Higher Secondary School
-                </h3>
+                    <h4 class="bb-footer-title">Connect With Us</h4>
 
-                <p class="bb-footer-description">
-                    We are committed to providing quality education that
-                    nurtures knowledge, character and creativity, empowering
-                    students to achieve their potential and become responsible
-                    individuals.
+                    <div class="bb-footer-social">
+                        <a href="https://www.facebook.com/p/Maragathaam-matric-higher-secondary-school-100070052740616/" aria-label="Facebook" class="bb-social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/maragathaam26/" aria-label="Instagram" class="bb-social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@maragathaammatrichrsecscho2953" aria-label="YouTube" class="bb-social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="mailto:info@maragathaamschool.com" aria-label="Email" class="bb-social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- QUICK LINKS -->
+                <div class="bb-footer-column">
+
+                    <h4 class="bb-footer-title">Quick Links</h4>
+
+                    <ul class="bb-footer-links">
+                        <li><a href="index.html"><i class="fas fa-angle-right"></i> Home</a></li>
+                        <li><a href="school-profile.html"><i class="fas fa-angle-right"></i> About Us</a></li>
+                        <li><a href="academic-excellence.html"><i class="fas fa-angle-right"></i> Academics</a></li>
+                        <li><a href="career.html"><i class="fas fa-angle-right"></i> Career</a></li>
+                        <li><a href="admission.html"><i class="fas fa-angle-right"></i> Admissions</a></li>
+                        <li><a href="contact.html"><i class="fas fa-angle-right"></i> Contact Us</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- CONTACT INFORMATION -->
+                <div class="bb-footer-column">
+
+                    <h4 class="bb-footer-title">Contact Information</h4>
+
+                    <div class="bb-contact-list">
+
+                        <div class="bb-contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>
+                                139/1, Mettu St, Renga Nagar, Perambalur, Tamil Nadu 621212.
+
+                            </p>
+                        </div>
+
+                        <div class="bb-contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <p>
+                                <a href="tel:9994036194
+">9994036194</a>
+                            </p>
+                        </div>
+
+                        <div class="bb-contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <p>
+                                  <a href="mailto:admissions@maragathaamschool.org">
+                                  admissions@maragathaamschool.org
+                                </a><br>
+                                <a href="mailto:maragathaam26@gmail.com">
+                                    maragathaam26@gmail.com
+                                </a>
+                            </p>
+                        </div>
+
+                        <div class="bb-contact-item">
+                            <i class="fas fa-globe"></i>
+                            <p>
+                                <a href="maragathaam.org" target="_blank" rel="noopener noreferrer">
+                                    www.maragathaamschool.org
+                                </a>
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- LOCATION MAP -->
+                <div class="bb-footer-column">
+
+                    <h4 class="bb-footer-title">Our Location</h4>
+
+                    <div class="bb-footer-map">
+                        <iframe
+                            src="https://maps.google.com/maps?q=Maragatham%20Matriculation%20School%20Perambalur&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                            title="Maragathaam Matriculation Higher Secondary School Location" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+                        </iframe>
+                    </div>
+
+                    <a class="bb-map-link"
+                        href="https://www.google.com/maps/search/?api=1&query=Maragatham+Matriculation+Higher+Secondary+School+Perambalur"
+                        target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-directions"></i>
+                        Get Directions
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- COPYRIGHT AND DESIGN LOGO -->
+            <div class="bb-footer-bottom">
+
+                <p class="bb-copyright">
+                    © <span id="bb-footer-year"></span>
+                    Maragathaam Matriculation Higher Secondary School.
+                    All Rights Reserved.
                 </p>
 
-                <h4 class="bb-footer-title">Connect With Us</h4>
-
-                <div class="bb-footer-social">
-                    <a href="#" aria-label="Facebook" class="bb-social-link">
-                        <i class="fab fa-facebook-f"></i>
-                    </a>
-                    <a href="#" aria-label="Instagram" class="bb-social-link">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                    <a href="#" aria-label="YouTube" class="bb-social-link">
-                        <i class="fab fa-youtube"></i>
-                    </a>
-                    <a href="mailto:info@maragathaamschool.com"
-                       aria-label="Email" class="bb-social-link">
-                        <i class="fas fa-envelope"></i>
+                <div class="bb-designed-by">
+                    <span>Designed by</span>
+                    <a href="https://eduweb.co.in/" aria-label="Website designer logo">
+                        <img src="assets/img/companylogo.png" alt="Website Design Logo">
                     </a>
                 </div>
-
-            </div>
-
-            <!-- QUICK LINKS -->
-            <div class="bb-footer-column">
-
-                <h4 class="bb-footer-title">Quick Links</h4>
-
-                <ul class="bb-footer-links">
-                    <li><a href="index.html"><i class="fas fa-angle-right"></i> Home</a></li>
-                    <li><a href="about.html"><i class="fas fa-angle-right"></i> About Us</a></li>
-                    <li><a href="academics.html"><i class="fas fa-angle-right"></i> Academics</a></li>
-                    <li><a href="facilities.html"><i class="fas fa-angle-right"></i> Facilities</a></li>
-                    <li><a href="gallery.html"><i class="fas fa-angle-right"></i> Gallery</a></li>
-                    <li><a href="admissions.html"><i class="fas fa-angle-right"></i> Admissions</a></li>
-                    <li><a href="contact.html"><i class="fas fa-angle-right"></i> Contact Us</a></li>
-                </ul>
-
-            </div>
-
-            <!-- CONTACT INFORMATION -->
-            <div class="bb-footer-column">
-
-                <h4 class="bb-footer-title">Contact Information</h4>
-
-                <div class="bb-contact-list">
-
-                    <div class="bb-contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <p>
-                            139/1, Mettu St, Renga Nagar, Perambalur, Tamil Nadu 621212.
-
-                        </p>
-                    </div>
-
-                    <div class="bb-contact-item">
-                        <i class="fas fa-phone-alt"></i>
-                        <p>
-                            <a href="tel:9994036194
-">9994036194</a>
-                        </p>
-                    </div>
-
-                    <div class="bb-contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <p>
-                            <a href="mailto:maragathaam26@gmail.com">
-                              maragathaam26@gmail.com
-                            </a>
-                        </p>
-                    </div>
-
-                    <div class="bb-contact-item">
-                        <i class="fas fa-globe"></i>
-                        <p>
-                            <a href="maragathaam.org" target="_blank"
-                               rel="noopener noreferrer">
-                              Maragathaam.org
-                            </a>
-                        </p>
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- LOCATION MAP -->
-            <div class="bb-footer-column">
-
-                <h4 class="bb-footer-title">Our Location</h4>
-
-                <div class="bb-footer-map">
-                    <iframe
-                        src="https://maps.google.com/maps?q=Maragatham%20Matriculation%20School%20Perambalur&t=&z=14&ie=UTF8&iwloc=&output=embed"
-                        title="Maragathaam Matriculation Higher Secondary School Location"
-                        loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade"
-                        allowfullscreen>
-                    </iframe>
-                </div>
-
-                <a class="bb-map-link"
-                   href="https://www.google.com/maps/search/?api=1&query=Maragatham+Matriculation+Higher+Secondary+School+Perambalur"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    <i class="fas fa-directions"></i>
-                    Get Directions
-                </a>
 
             </div>
 
         </div>
 
-        <!-- COPYRIGHT AND DESIGN LOGO -->
-        <div class="bb-footer-bottom">
+        <!-- SCROLL TO TOP -->
+        <button class="bb-scroll-top" id="bb-scroll-top" type="button" aria-label="Scroll to top">
+            <i class="fas fa-chevron-up"></i>
+        </button>
 
-            <p class="bb-copyright">
-                © <span id="bb-footer-year"></span>
-                Maragathaam Matriculation Higher Secondary School.
-                All Rights Reserved.
-            </p>
+    </footer>
 
-            <div class="bb-designed-by">
-                <span>Designed by</span>
-                <a href="https://eduweb.co.in/" aria-label="Website designer logo">
-                    <img src="assets/photos/companylogo.png"
-                         alt="Website Design Logo">
-                </a>
-            </div>
+    <!-- FOOTER YEAR -->
+    <script>
+        document.getElementById("bb-footer-year").textContent =
+            new Date().getFullYear();
+    </script>
 
-        </div>
+    <!-- Include Font Awesome only if your website does not already load it -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const year = document.getElementById("bb-footer-year");
+            const topButton = document.getElementById("bb-scroll-top");
 
-    <!-- SCROLL TO TOP -->
-    <button class="bb-scroll-top"
-            id="bb-scroll-top"
-            type="button"
-            aria-label="Scroll to top">
-        <i class="fas fa-chevron-up"></i>
-    </button>
+            if (year) {
+                year.textContent = new Date().getFullYear();
+            }
 
-</footer>
-
-<!-- FOOTER YEAR -->
-<script>
-    document.getElementById("bb-footer-year").textContent =
-        new Date().getFullYear();
-</script>
-
-<!-- Include Font Awesome only if your website does not already load it -->
-<link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-    const year = document.getElementById("bb-footer-year");
-    const topButton = document.getElementById("bb-scroll-top");
-
-    if (year) {
-        year.textContent = new Date().getFullYear();
-    }
-
-    if (topButton) {
-        topButton.addEventListener("click", function () {
-            window.scrollTo({
-                top: 0,
-                behavior: "smooth"
-            });
+            if (topButton) {
+                topButton.addEventListener("click", function () {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: "smooth"
+                    });
+                });
+            }
         });
-    }
-});
-</script>
+    </script>
 
-  <!-- Scripts -->
-  <script src="assets/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/three.min.js"></script>
-  <script src="assets/js/gsap.min.js"></script>
-  <script src="assets/js/swiper-bundle.min.js"></script>
-  <script src="assets/js/aos.js"></script>
-  <script src="assets/js/typed.umd.js"></script>
-  <script src="assets/js/main.js"></script>
+    <!-- Scripts -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/three.min.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/aos.js"></script>
+    <script src="assets/js/typed.umd.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 
 

@@ -755,9 +755,9 @@ background: linear-gradient(110deg, #1F7A35, #63B82E, #FFD43B);
 
 .bb-footer-container {
     width: 100%;
-    max-width: 1280px;
+    max-width: 1400px;
     margin: 0 auto;
-    padding: 32px 22px 0;
+    padding: 30px 12px 0;
 }
 
 /* MAIN GRID */
