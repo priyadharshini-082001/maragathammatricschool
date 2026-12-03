@@ -431,8 +431,8 @@ body {
 
 .vm-content p {
     color: #000000;
-    font-size: 17px;
-    font-weight: 400;
+    font-size: 18px;
+    font-weight: 500;
     line-height: 1.85;
     text-align: justify;
     margin: 0;
@@ -475,7 +475,7 @@ body {
     }
 
     .vm-content p {
-        font-size: 16px;
+        font-size: 18px;
         line-height: 1.8;
     }
 }
